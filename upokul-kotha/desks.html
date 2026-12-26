@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>বিভাগসমূহ — উপকূল কথা</title>
+  <link rel="stylesheet" href="css/01-tokens.css">
+  <link rel="stylesheet" href="css/02-structure.css">
+  <link rel="stylesheet" href="css/03-editorial.css">
+</head>
+<body>
+  <header class="masthead container">
+    <h1 class="brand-title"><a href="index.html">উপকূল কথা</a></h1>
+    <nav class="nav-bar">
+      <ul class="nav-links">
+        <li><a href="index.html">প্রথম পাতা</a></li>
+        <li><a href="desks.html">বিভাগসমূহ</a></li>
+        <li><a href="story.html">বিশেষ প্রতিবেদন</a></li>
+        <li><a href="newsroom.html">সম্পাদকীয় ও চিঠি</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h2>শীতকালীন আর্কাইভ ও ফিল্টার</h2>
+
+    <input type="radio" name="desk-filter" id="cat-all" checked>
+    <input type="radio" name="desk-filter" id="cat-weather">
+    <input type="radio" name="desk-filter" id="cat-agri">
+    <input type="radio" name="desk-filter" id="cat-civic">
+    <input type="radio" name="desk-filter" id="cat-culture">
+
+    <div class="filter-bar" role="group" aria-label="বিভাগ অনুযায়ী ফিল্টার">
+      <label for="cat-all" class="filter-label">সব (৮)</label>
+      <label for="cat-weather" class="filter-label">আবহাওয়া</label>
+      <label for="cat-agri" class="filter-label">কৃষি ও চর</label>
+      <label for="cat-civic" class="filter-label">নাগরিক জীবন</label>
+      <label for="cat-culture" class="filter-label">সংস্কৃতি</label>
+    </div>
+
+    <div class="archive-grid">
+      <article class="story-card" data-cat="weather">
+        <span class="badge">আবহাওয়া</span>
+        <h3>হাতিয়ার উপকূলে ভোরের তাপমাত্রা ১২ ডিগ্রির ঘরে</h3>
+        <p>নিঝুম দ্বীপ ও সংলগ্ন চরে শীতের তীব্রতায় মৎস্যজীবীদের প্রস্তুতি।</p>
+      </article>
+      <article class="story-card" data-cat="weather">
+        <span class="badge">আবহাওয়া</span>
+        <h3>কুয়াশায় ঢাকা মাইজদী-সোনাপুর মহাসড়ক</h3>
+        <p>সকাল ৮টা পর্যন্ত হেডলাইট জ্বালিয়ে চলছে গণপরিবহন।</p>
+      </article>
+      <article class="story-card" data-cat="agri">
+        <span class="badge">কৃষি ও চর</span>
+        <h3>সুবর্ণচরে শীতকালীন শিম ও টমেটোর বাম্পার ফলন</h3>
+        <p>ঢাকা ও চট্টগ্রামের পাইকাররা সরাসরি খেত থেকে সংগ্রহ করছেন।</p>
+      </article>
+      <article class="story-card" data-cat="agri">
+        <span class="badge">কৃষি ও চর</span>
+        <h3>বেগমগঞ্জে খেজুর গাছের পরিচর্যায় ব্যস্ত মৌসুমি গাছি</h3>
+        <p>ভোরের রসে তৈরি পাটালি গুড়ের চাহিদা বাড়ছে স্থানীয় বাজারে।</p>
+      </article>
+      <article class="story-card" data-cat="civic">
+        <span class="badge">নাগরিক জীবন</span>
+        <h3>সদর হাসপাতালে শীতজনিত সর্দি-কাশি ও নিউমোনিয়ার চাপ</h3>
+        <p>শিশু ও বয়স্কদের জন্য বাড়তি সতর্কতার পরামর্শ চিকিৎসকদের।</p>
+      </article>
+      <article class="story-card" data-cat="civic">
+        <span class="badge">নাগরিক জীবন</span>
+        <h3>চৌমুহনী ফুটপাতে পুরনো সোয়েটার ও চাদরের কেনাবেচা</h3>
+        <p>স্বল্প আয়ের মানুষের ভরসা ভ্রাম্যমাণ শীতবস্ত্রের দোকান।</p>
+      </article>
+      <article class="story-card" data-cat="culture">
+        <span class="badge">সংস্কৃতি</span>
+        <h3>পৌষের সন্ধ্যায় গ্রাম্য পিঠা উৎসবে ফিরছে বৈঠকখানা</h3>
+        <p>ভাপা ও চিতই পিঠার ঘ্রাণে মুখর সেনবাগের গ্রামীণ উঠোন।</p>
+      </article>
+      <article class="story-card" data-cat="culture">
+        <span class="badge">সংস্কৃতি</span>
+        <h3>নোয়াখালী জিলা স্কুল মাঠে শীতকালীন পাঠচক্র ও লোকগান</h3>
+        <p>তরুণদের উদ্যোগে উপকূলীয় লোকজ ঐতিহ্য সংরক্ষণের চেষ্টা।</p>
+      </article>
+    </div>
+  </main>
+
+  <footer class="container site-footer">
+    <span>© ২০২৬ উপকূল কথা</span>
+    <span><a href="index.html">প্রথম পাতায় ফিরুন</a></span>
+  </footer>
+</body>
+</html>

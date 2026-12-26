@@ -1,0 +1,131 @@
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg-paper);
+  color: var(--ink-primary);
+  font-family: var(--font-body);
+  line-height: 1.7;
+}
+
+.container {
+  max-width: 1220px;
+  margin: 0 auto;
+  padding: 0 var(--space-2);
+}
+
+/* Masthead & Nav */
+.masthead {
+  border-bottom: 3px double var(--ink-primary);
+  padding: var(--space-2) 0 var(--space-1);
+}
+
+.masthead-meta {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--space-1);
+  font-family: var(--font-ui);
+  font-size: var(--text-xs);
+  border-bottom: var(--border-subtle);
+  padding-bottom: 0.4rem;
+}
+
+.nav-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: var(--border-hairline);
+  padding: 0.6rem 0;
+}
+
+.nav-links {
+  display: flex;
+  gap: var(--space-3);
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+/* Mobile Drawer via Pure CSS */
+.nav-toggle, .drawer-backdrop { display: none; }
+.drawer-btn {
+  display: none;
+  font-family: var(--font-ui);
+  border: var(--border-hairline);
+  padding: 0.3rem 0.7rem;
+  cursor: pointer;
+}
+
+/* Asymmetric Hero Grid (7fr 3fr 2fr) */
+.frontpage-grid {
+  display: grid;
+  grid-template-columns: 7fr 3fr 2fr;
+  gap: var(--space-3);
+  margin: var(--space-3) 0 var(--space-4);
+}
+
+.frontpage-grid > * + * {
+  border-left: var(--border-subtle);
+  padding-left: var(--space-2);
+}
+
+/* Story Page Sticky Rail */
+.story-layout {
+  display: grid;
+  grid-template-columns: 240px minmax(0, 66ch) 1fr;
+  gap: var(--space-3);
+  margin: var(--space-3) 0;
+}
+
+.sticky-rail {
+  position: sticky;
+  top: var(--space-2);
+  align-self: start;
+}
+
+/* Archive Grid & Radio Filter */
+.archive-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-2);
+  margin: var(--space-3) 0;
+}
+
+.filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1);
+  margin: var(--space-2) 0;
+}
+
+.filter-bar input[type="radio"] { display: none; }
+
+/* Staff Grid */
+.staff-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: var(--space-2);
+  margin: var(--space-2) 0 var(--space-3);
+}
+
+@media (max-width: 900px) {
+  .frontpage-grid, .story-layout, .archive-grid {
+    grid-template-columns: 1fr;
+  }
+  .frontpage-grid > * + * {
+    border-left: 0;
+    border-top: var(--border-subtle);
+    padding-left: 0;
+    padding-top: var(--space-2);
+  }
+  .sticky-rail { position: static; }
+  .drawer-btn { display: inline-block; }
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    gap: var(--space-1);
+    padding: var(--space-2) 0;
+  }
+  #nav-drawer:checked ~ .nav-links { display: flex; }
+}
